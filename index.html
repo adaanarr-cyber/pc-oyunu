@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoGenesis - Sandbox Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="header">
+            <h1>🌿 EcoGenesis</h1>
+            <p>Restore the ecosystem. Balance nature. Achieve harmony.</p>
+        </div>
+
+        <div id="game-wrapper">
+            <canvas id="gameCanvas" width="1200" height="700"></canvas>
+            
+            <div id="sidebar">
+                <div id="stats">
+                    <h3>📊 Eco Stats</h3>
+                    <div class="stat-item">
+                        <label>Eco Balance:</label>
+                        <div id="eco-balance" class="stat-bar">
+                            <div id="eco-balance-fill" class="stat-fill"></div>
+                        </div>
+                        <span id="eco-value">50%</span>
+                    </div>
+                    <div class="stat-item">
+                        <label>Soil Health:</label>
+                        <div id="soil-health" class="stat-bar">
+                            <div id="soil-health-fill" class="stat-fill"></div>
+                        </div>
+                        <span id="soil-value">75%</span>
+                    </div>
+                    <div class="stat-item">
+                        <label>Pollution:</label>
+                        <div id="pollution" class="stat-bar">
+                            <div id="pollution-fill" class="stat-fill"></div>
+                        </div>
+                        <span id="pollution-value">20%</span>
+                    </div>
+                    <div class="stat-item">
+                        <label>Wildlife:</label>
+                        <span id="wildlife-count">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <label>Trees:</label>
+                        <span id="tree-count">0</span>
+                    </div>
+                </div>
+
+                <div id="controls">
+                    <h3>🎮 Controls</h3>
+                    <div class="control-item">
+                        <strong>Movement:</strong>
+                        <p>Arrow Keys or WASD</p>
+                    </div>
+                    <div class="control-item">
+                        <strong>Plant Tree:</strong>
+                        <p>P</p>
+                    </div>
+                    <div class="control-item">
+                        <strong>Clean Pollution:</strong>
+                        <p>C</p>
+                    </div>
+                    <div class="control-item">
+                        <strong>Harvest:</strong>
+                        <p>H</p>
+                    </div>
+                    <div class="control-item">
+                        <strong>Pause/Resume:</strong>
+                        <p>Space</p>
+                    </div>
+                </div>
+
+                <div id="info">
+                    <h3>ℹ️ Info</h3>
+                    <p id="game-message">Welcome to EcoGenesis!</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="footer">
+            <p>© 2025 EcoGenesis | Designed for environmental awareness | v1.0</p>
+        </div>
+    </div>
+
+    <!-- Game Scripts -->
+    <script src="js/engine.js"></script>
+    <script src="js/world.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/ecosystem.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

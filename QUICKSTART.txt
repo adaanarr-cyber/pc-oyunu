@@ -1,0 +1,146 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                    🌿 EcoGenesis - Quick Start Guide 🌿                   ║
+║                                                                            ║
+║                  HTML5 Sandbox Game - No Installation Required             ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 HOW TO PLAY (3 SIMPLE STEPS)
+
+1. DOWNLOAD
+   - Download or clone the EcoGenesis folder
+   - Ensure all files are in the same directory
+
+2. OPEN
+   - Double-click "index.html" to open in your browser
+   - OR use a local web server (see INSTALLATION.md)
+
+3. PLAY
+   - Start playing immediately!
+   - No installation, no dependencies, no setup required
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎮 GAME CONTROLS
+
+Movement:        Arrow Keys or WASD
+Plant Tree:      P
+Clean Pollution: C
+Harvest:         H
+Pause/Resume:    Space
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 GAME OBJECTIVE
+
+Restore and maintain a healthy ecosystem:
+- Plant trees to improve the environment
+- Clean pollution to reduce damage
+- Harvest resources to gather materials
+- Monitor your eco-balance (keep it above 50%)
+- Watch wildlife populations grow
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 FILE STRUCTURE
+
+EcoGenesis/
+├── index.html              ← OPEN THIS FILE TO PLAY
+├── README.md               ← Full gameplay guide
+├── INSTALLATION.md         ← Setup help
+├── ARCHITECTURE.md         ← Technical documentation
+├── GAME_DESIGN.md         ← Game design document
+├── PROJECT_SUMMARY.md     ← Project overview
+├── QUICKSTART.txt         ← This file
+├── css/
+│   └── style.css
+└── js/
+    ├── engine.js
+    ├── world.js
+    ├── player.js
+    ├── ecosystem.js
+    ├── ui.js
+    └── main.js
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ TROUBLESHOOTING
+
+Problem: Game doesn't load
+Solution: Use a local web server (see INSTALLATION.md)
+
+Problem: Controls don't respond
+Solution: Click on the game canvas to ensure it has focus
+
+Problem: Game runs slowly
+Solution: Close other browser tabs, try a different browser
+
+Problem: See error messages
+Solution: Check browser console (F12) for details
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION
+
+For more information, read:
+- README.md - Complete gameplay guide
+- INSTALLATION.md - Detailed setup instructions
+- ARCHITECTURE.md - Technical details for developers
+- GAME_DESIGN.md - Game design philosophy
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ FEATURES
+
+✅ Fully functional sandbox game
+✅ No external dependencies
+✅ Runs in any modern browser
+✅ 60 FPS smooth gameplay
+✅ Educational ecosystem simulation
+✅ Beautiful nature-inspired graphics
+✅ Responsive UI design
+✅ Comprehensive documentation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🌍 BROWSER SUPPORT
+
+✅ Chrome 90+
+✅ Firefox 88+
+✅ Safari 14+
+✅ Edge 90+
+✅ Opera 76+
+❌ Internet Explorer (not supported)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎓 EDUCATIONAL VALUE
+
+Learn about:
+- Ecosystem management
+- Environmental balance
+- Sustainability
+- Systems thinking
+- Cause and effect relationships
+- Game design principles
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 READY TO PLAY?
+
+1. Open "index.html" in your browser
+2. Read the on-screen instructions
+3. Start restoring the ecosystem!
+
+Enjoy EcoGenesis! 🌿
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Version: 1.0
+Status: Production Ready
+Last Updated: October 26, 2025
+
+For more help, see README.md or INSTALLATION.md
